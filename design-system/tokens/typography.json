@@ -1,0 +1,19 @@
+{
+  "name": "Typography",
+  "description": "Four-step type scale + three weights. Sans for everything; mono for code, IDs, and token names.",
+  "scale": {
+    "header": { "size": "1.25rem",   "lineHeight": "1.75rem" },
+    "title":  { "size": "1rem",      "lineHeight": "1.5rem"  },
+    "body":   { "size": "0.8125rem", "lineHeight": "1.25rem" },
+    "label":  { "size": "0.6875rem", "lineHeight": "1rem"    }
+  },
+  "weights": {
+    "regular":  400,
+    "medium":   500,
+    "semibold": 600
+  },
+  "fonts": {
+    "sans": "Inter, -apple-system, BlinkMacSystemFont, sans-serif",
+    "mono": "'JetBrains Mono', 'SF Mono', Menlo, monospace"
+  }
+}

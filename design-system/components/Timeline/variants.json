@@ -1,0 +1,16 @@
+{
+  "props": [],
+  "matrix": {},
+  "examples": [
+    {
+      "label": "Recent activity",
+      "props": {
+        "events": [
+          { "id": "1", "title": "Jian deployed v2.3 to production", "timestamp": "12 min ago" },
+          { "id": "2", "title": "CI passed on branch main", "timestamp": "1 hr ago" },
+          { "id": "3", "title": "PR #482 merged", "timestamp": "Yesterday" }
+        ]
+      }
+    }
+  ]
+}

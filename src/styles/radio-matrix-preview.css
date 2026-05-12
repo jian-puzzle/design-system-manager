@@ -1,0 +1,24 @@
+/* Radio preview — multi-column inside themed stage */
+
+.radio-preview-columns {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-2xl);
+  align-items: start;
+}
+
+@media (max-width: 60rem) {
+  .radio-preview-columns {
+    grid-template-columns: 1fr;
+  }
+}
+
+.radio-preview-group-vertical {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.radio-preview-group-vertical .check-row {
+  margin: 0;
+}

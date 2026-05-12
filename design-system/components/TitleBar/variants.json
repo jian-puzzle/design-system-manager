@@ -1,0 +1,7 @@
+{
+  "props": [],
+  "matrix": {},
+  "examples": [
+    { "label": "Plain", "props": { "title": "Project settings" } }
+  ]
+}

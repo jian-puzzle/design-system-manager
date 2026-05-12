@@ -1,0 +1,82 @@
+{
+  "props": [],
+  "matrix": {},
+  "examples": [
+    {
+      "label": "Action menu (defaults)",
+      "props": {
+        "grouping": true,
+        "searchBar": false,
+        "actionBar": true,
+        "sections": [
+          {
+            "items": [
+              {
+                "id": "rename",
+                "label": "Rename",
+                "hasLeftIcon": true,
+                "shortcut": "R"
+              },
+              {
+                "id": "duplicate",
+                "label": "Duplicate",
+                "shortcut": "⌘D",
+                "active": true
+              },
+              {
+                "id": "share",
+                "label": "Share…",
+                "secondaryLabel": "Team",
+                "hasChevron": true
+              }
+            ]
+          },
+          {
+            "title": "Danger zone",
+            "items": [
+              {
+                "id": "delete",
+                "label": "Delete",
+                "danger": true,
+                "hasLeftIcon": true,
+                "shortcut": "⌫"
+              },
+              { "id": "archive", "label": "Archive", "disabled": true },
+              {
+                "id": "large",
+                "label": "Large row",
+                "size": "lg",
+                "shortcut": "L",
+                "hasChevron": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "label": "With search",
+      "props": {
+        "grouping": true,
+        "searchBar": true,
+        "actionBar": true,
+        "sections": [
+          {
+            "title": "Edit",
+            "items": [
+              { "id": "cut", "label": "Cut", "hasLeftIcon": true, "shortcut": "⌘X" },
+              { "id": "copy", "label": "Copy", "shortcut": "⌘C" },
+              {
+                "id": "paste",
+                "label": "Paste",
+                "shortcut": "⌘V",
+                "size": "lg",
+                "hasChevron": true
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

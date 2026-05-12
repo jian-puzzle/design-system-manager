@@ -1,0 +1,13 @@
+{
+  "name": "Radius",
+  "description": "Corner radii. Use 'full' for pills and circles only.",
+  "scale": {
+    "none": "0",
+    "xs":   "0.25rem",
+    "sm":   "0.5rem",
+    "md":   "0.75rem",
+    "lg":   "1rem",
+    "xl":   "1.25rem",
+    "full": "9999px"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "name": "Color scale",
+  "description": "Hue primitives. Each hue has nine steps. Step 500 is the base; the others derive from it via color-mix(in srgb, base N%, white|black).",
+  "hues": {
+    "green": "#50FAAB",
+    "blue": "#63C5FF",
+    "yellow": "#F7DB60",
+    "orange": "#FC7413",
+    "red": "#E7366C",
+    "pink": "#FF63EF",
+    "purple": "#C08FEE"
+  },
+  "steps": [
+    100,
+    200,
+    300,
+    400,
+    500,
+    600,
+    700,
+    800,
+    900
+  ],
+  "stepFormula": {
+    "100": "color-mix(in srgb, base 20%, white)",
+    "200": "color-mix(in srgb, base 40%, white)",
+    "300": "color-mix(in srgb, base 60%, white)",
+    "400": "color-mix(in srgb, base 80%, white)",
+    "500": "base",
+    "600": "color-mix(in srgb, base 80%, black)",
+    "700": "color-mix(in srgb, base 60%, black)",
+    "800": "color-mix(in srgb, base 40%, black)",
+    "900": "color-mix(in srgb, base 20%, black)"
+  },
+  "alpha": {
+    "black": "#000000",
+    "white": "#FFFFFF",
+    "stops": [
+      25,
+      50,
+      100,
+      200,
+      300,
+      400,
+      500,
+      600,
+      700,
+      800,
+      900
+    ],
+    "convention": "label / 10 = percent (so --white-25 = 2.5%)"
+  },
+  "neutrals": {
+    "neutral": "#121221",
+    "neutral-subdue": "#171629"
+  },
+  "stepPercents": {
+    "100": 20,
+    "200": 40,
+    "300": 60,
+    "400": 80,
+    "600": 80,
+    "700": 60,
+    "800": 40,
+    "900": 20
+  }
+}

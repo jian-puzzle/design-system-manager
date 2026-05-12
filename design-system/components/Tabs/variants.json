@@ -1,0 +1,27 @@
+{
+  "props": [],
+  "matrix": {},
+  "examples": [
+    {
+      "label": "Three tabs",
+      "props": {
+        "items": [
+          { "id": "overview", "label": "Overview" },
+          { "id": "props", "label": "Props" },
+          { "id": "usage", "label": "Usage" }
+        ],
+        "defaultActive": "overview"
+      }
+    },
+    {
+      "label": "Disabled tab",
+      "props": {
+        "items": [
+          { "id": "active", "label": "Active" },
+          { "id": "disabled", "label": "Disabled", "disabled": true },
+          { "id": "third", "label": "Third" }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+/* Modal matrix preview — centered demos inside themed stage */
+
+.modal-matrix-preview .modal-preview-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr));
+  gap: var(--space-2xl);
+  align-items: start;
+  justify-items: center;
+  width: 100%;
+}
+
+.modal-matrix-preview .modal-preview-column {
+  width: 100%;
+  max-width: 30rem;
+}

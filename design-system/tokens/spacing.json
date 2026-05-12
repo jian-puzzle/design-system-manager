@@ -1,0 +1,14 @@
+{
+  "name": "Spacing",
+  "description": "T-shirt sizes from xs to 4xl. Use for padding, gap, and margin. Avoid arbitrary pixel values.",
+  "scale": {
+    "xs":  "0.25rem",
+    "sm":  "0.5rem",
+    "md":  "0.75rem",
+    "lg":  "1rem",
+    "xl":  "1.25rem",
+    "2xl": "1.5rem",
+    "3xl": "2rem",
+    "4xl": "3rem"
+  }
+}

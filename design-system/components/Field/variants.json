@@ -1,0 +1,57 @@
+{
+  "props": ["size"],
+  "matrix": {
+    "size": ["sm", "md", "lg"]
+  },
+  "defaultProps": {
+    "label": "Workspace name",
+    "description": "Shown on invites and the sidebar.",
+    "placeholder": "Acme Design",
+    "size": "md"
+  },
+  "examples": [
+    {
+      "label": "Required text",
+      "props": {
+        "label": "Email",
+        "required": true,
+        "placeholder": "you@company.com"
+      }
+    },
+    {
+      "label": "Optional + hint",
+      "props": {
+        "label": "Phone",
+        "optional": true,
+        "description": "We only call for security alerts.",
+        "placeholder": "+1 …",
+        "variant": "tel"
+      }
+    },
+    {
+      "label": "Error",
+      "props": {
+        "label": "Username",
+        "defaultValue": "admin",
+        "error": "That username is taken."
+      }
+    },
+    {
+      "label": "Password",
+      "props": {
+        "label": "Password",
+        "required": true,
+        "variant": "password",
+        "placeholder": "••••••••"
+      }
+    },
+    {
+      "label": "Submittable",
+      "props": {
+        "label": "Subscribe",
+        "variant": "submittable",
+        "placeholder": "Email address"
+      }
+    }
+  ]
+}

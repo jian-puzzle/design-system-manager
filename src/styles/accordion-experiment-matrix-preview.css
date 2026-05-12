@@ -1,0 +1,91 @@
+.accordion-experiment-matrix-preview {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+}
+
+.accordion-experiment-matrix-preview .accordion-exp-reference-block {
+  margin-bottom: var(--space-md);
+}
+
+.accordion-experiment-matrix-preview .accordion-exp-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr));
+  gap: var(--space-lg);
+  align-items: start;
+}
+
+.accordion-experiment-matrix-preview .accordion-exp-cell {
+  border: 1px solid var(--outline-most-subdue);
+  border-radius: var(--radius-md);
+  padding: var(--space-md);
+  background: var(--surface-base);
+}
+
+.accordion-experiment-matrix-preview .accordion-exp-cell-caption {
+  font-size: var(--type-caption-size, 0.8125rem);
+  color: var(--text-secondary);
+  margin-bottom: var(--space-sm);
+  line-height: 1.35;
+}
+
+.accordion-experiment-matrix-preview .accordion-exp-cell .accordion {
+  max-width: none;
+}
+
+.accordion-experiment-matrix-preview .accordion-exp-single {
+  max-width: 40rem;
+}
+
+.token-property-live-preview .accordion-exp-strip-wrap .accordion {
+  max-width: 36rem;
+}
+
+.accordion-experiment-matrix-preview .accordion-exp-figma-matrix {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2xl);
+  align-items: flex-start;
+}
+
+.accordion-experiment-matrix-preview .accordion-exp-figma-matrix--single {
+  max-width: 40rem;
+}
+
+.accordion-experiment-matrix-preview .accordion-exp-figma-column {
+  flex: 1 1 16rem;
+  min-width: 14rem;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xl);
+}
+
+.accordion-experiment-matrix-preview .accordion-exp-tone-block {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.accordion-experiment-matrix-preview .accordion-exp-tone-label {
+  font-size: var(--type-caption-size, 0.8125rem);
+  color: var(--text-tertiary);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.accordion-experiment-matrix-preview .accordion-exp-mini-stack {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+}
+
+.accordion-experiment-matrix-preview .accordion-exp-mini-stack .accordion-exp-cell {
+  margin-bottom: 0;
+}
+
+.accordion-experiment-matrix-preview .accordion-exp-filtered-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr));
+  gap: var(--space-xl);
+  align-items: start;
+}

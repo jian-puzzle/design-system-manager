@@ -1,0 +1,14 @@
+{
+  "props": [],
+  "matrix": {},
+  "examples": [
+    {
+      "label": "Three selected",
+      "props": { "selectedCount": 3 }
+    },
+    {
+      "label": "Single row",
+      "props": { "selectedCount": 1 }
+    }
+  ]
+}

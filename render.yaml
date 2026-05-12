@@ -1,0 +1,10 @@
+# https://render.com/docs/blueprint-spec
+# After push to GitHub: New → Blueprint → select repo → apply (creates one Web Service).
+services:
+  - type: web
+    name: design-system-manager
+    runtime: node
+    plan: free
+    buildCommand: npm ci && npm run build
+    startCommand: NODE_ENV=production npm start
+    healthCheckPath: /api/health

@@ -1,0 +1,27 @@
+{
+  "props": ["filled"],
+  "matrix": { "filled": [false, true] },
+  "defaultProps": { "filled": false },
+  "examples": [
+    {
+      "label": "Outlined",
+      "props": {
+        "filled": false,
+        "items": [
+          { "id": "a", "title": "What are tokens?", "body": "Design tokens are named values that drive the look of the system." },
+          { "id": "b", "title": "How do themes work?", "body": "Toggle data-theme on <html> to flip the entire system." }
+        ]
+      }
+    },
+    {
+      "label": "Filled",
+      "props": {
+        "filled": true,
+        "items": [
+          { "id": "a", "title": "Filled style", "body": "Uses --outline-more-subdue as the row background." },
+          { "id": "b", "title": "Used for FAQs", "body": "Lower visual weight; suits dense content." }
+        ]
+      }
+    }
+  ]
+}

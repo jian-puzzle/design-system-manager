@@ -1,0 +1,24 @@
+{
+  "props": [],
+  "matrix": {},
+  "examples": [
+    {
+      "label": "Step 1 of 3",
+      "props": {
+        "title": "Welcome",
+        "description": "Use bulk actions from the toolbar after selecting rows.",
+        "stepIndex": 0,
+        "stepCount": 3
+      }
+    },
+    {
+      "label": "Final step",
+      "props": {
+        "title": "You are set",
+        "description": "Dismiss anytime with the close control or finish with Got it.",
+        "stepIndex": 2,
+        "stepCount": 3
+      }
+    }
+  ]
+}

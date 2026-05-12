@@ -1,0 +1,18 @@
+{
+  "props": ["on", "disabled", "label"],
+  "matrix": {
+    "on": [false, true],
+    "disabled": [false, true]
+  },
+  "defaultProps": {
+    "on": false,
+    "label": "Notifications"
+  },
+  "examples": [
+    { "label": "Off", "props": { "on": false, "label": "Wi-Fi" } },
+    { "label": "On", "props": { "on": true, "label": "Bluetooth" } },
+    { "label": "No label", "props": { "on": false, "ariaLabel": "Dense mode" } },
+    { "label": "Disabled off", "props": { "on": false, "disabled": true, "label": "Unavailable" } },
+    { "label": "Disabled on", "props": { "on": true, "disabled": true, "label": "Locked on" } }
+  ]
+}

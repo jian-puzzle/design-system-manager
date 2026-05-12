@@ -1,0 +1,7 @@
+{
+  "props": [],
+  "matrix": {},
+  "examples": [
+    { "label": "Default", "props": { "title": "Welcome back", "subtitle": "Log in to your workspace" } }
+  ]
+}

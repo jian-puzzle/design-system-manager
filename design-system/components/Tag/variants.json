@@ -1,0 +1,17 @@
+{
+  "props": ["variant", "size"],
+  "matrix": {
+    "variant": ["default", "status", "special", "info", "monetize", "positive", "error"],
+    "size": ["sm", "md"]
+  },
+  "defaultProps": { "variant": "default", "size": "sm" },
+  "examples": [
+    { "label": "Default", "props": { "variant": "default" }, "children": "Draft" },
+    { "label": "Status (with dot)", "props": { "variant": "status", "dot": true }, "children": "Active" },
+    { "label": "Positive", "props": { "variant": "positive", "dot": true }, "children": "Live" },
+    { "label": "Error", "props": { "variant": "error", "dot": true }, "children": "Failed" },
+    { "label": "Info", "props": { "variant": "info" }, "children": "New" },
+    { "label": "Special", "props": { "variant": "special" }, "children": "Beta" },
+    { "label": "Monetize", "props": { "variant": "monetize" }, "children": "Pro" }
+  ]
+}

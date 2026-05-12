@@ -1,0 +1,18 @@
+{
+  "props": [],
+  "matrix": {},
+  "examples": [
+    {
+      "label": "Inbox",
+      "props": {
+        "items": [
+          { "id": "all", "label": "All", "badge": 24 },
+          { "id": "starred", "label": "Starred" },
+          { "id": "drafts", "label": "Drafts", "badge": 3 },
+          { "id": "spam", "label": "Spam" }
+        ],
+        "defaultActive": "all"
+      }
+    }
+  ]
+}

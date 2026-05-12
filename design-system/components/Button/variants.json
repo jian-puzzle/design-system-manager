@@ -1,0 +1,18 @@
+{
+  "props": ["variant", "size"],
+  "matrix": {
+    "variant": ["primary", "secondary", "tertiary", "special", "monetize", "destructive", "destructive-secondary"],
+    "size": ["sm", "md", "lg"]
+  },
+  "defaultProps": { "variant": "primary", "size": "md" },
+  "examples": [
+    { "label": "Primary", "props": { "variant": "primary", "size": "md" }, "children": "Save changes" },
+    { "label": "Secondary", "props": { "variant": "secondary", "size": "md" }, "children": "Cancel" },
+    { "label": "Tertiary", "props": { "variant": "tertiary", "size": "md" }, "children": "More" },
+    { "label": "Special", "props": { "variant": "special", "size": "md" }, "children": "Try AI" },
+    { "label": "Monetize", "props": { "variant": "monetize", "size": "md" }, "children": "Upgrade" },
+    { "label": "Destructive", "props": { "variant": "destructive", "size": "md" }, "children": "Delete" },
+    { "label": "Small primary", "props": { "variant": "primary", "size": "sm" }, "children": "Save" },
+    { "label": "Large primary", "props": { "variant": "primary", "size": "lg" }, "children": "Continue" }
+  ]
+}

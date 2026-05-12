@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Design System Manager</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div id="root">
+      <div
+        id="dsm-boot"
+        style="
+          min-height: 100vh;
+          margin: 0;
+          padding: 2rem;
+          font-family: system-ui, sans-serif;
+          background: #171629;
+          color: #e4e4e7;
+        "
+      >
+        <p style="margin: 0 0 0.5rem; font-weight: 600">Loading Design System Manager…</p>
+        <p style="margin: 0; font-size: 0.875rem; color: #a1a1aa; max-width: 28rem">
+          If this message never disappears, open DevTools → Console, fix the reported error, and reload.
+          Run <code style="background: #171629; padding: 0.1rem 0.35rem; border-radius: 4px">npm run dev</code> from
+          the repo root so the API on port 5274 is up (Vite proxies <code style="background: #171629; padding: 0.1rem 0.35rem; border-radius: 4px">/api</code>).
+        </p>
+      </div>
+    </div>
+    <script type="module" src="/src/main.tsx"></script>
+    <noscript>
+      <p style="padding: 2rem; font-family: system-ui">Enable JavaScript to use this app.</p>
+    </noscript>
+  </body>
+</html>

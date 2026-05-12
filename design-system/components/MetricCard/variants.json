@@ -1,0 +1,65 @@
+{
+  "props": [],
+  "matrix": {},
+  "examples": [
+    {
+      "label": "Revenue (line)",
+      "props": {
+        "title": "Net revenue",
+        "value": "$182,455",
+        "size": "default",
+        "state": "default",
+        "hasTrend": true,
+        "trendDirection": "up",
+        "trendSentiment": "positive",
+        "trendValue": "12.4%",
+        "chartType": "line",
+        "chart": [3, 4, 3, 5, 6, 5, 7, 6, 8, 9, 8, 10],
+        "headerAction": "chevron"
+      }
+    },
+    {
+      "label": "Churn (down = good)",
+      "props": {
+        "title": "Churn",
+        "value": "1.8%",
+        "hasTrend": true,
+        "trendDirection": "down",
+        "trendSentiment": "positive",
+        "trendValue": "0.4 pts",
+        "chartType": "line",
+        "chart": [10, 9, 8, 8, 7, 6, 6, 5, 5, 4, 4, 3],
+        "headerAction": "chevron"
+      }
+    },
+    {
+      "label": "Burn (up = bad)",
+      "props": {
+        "title": "Net burn",
+        "value": "$48.2k",
+        "hasTrend": true,
+        "trendDirection": "up",
+        "trendSentiment": "negative",
+        "trendValue": "8%",
+        "isEstimated": true,
+        "chartType": "bar",
+        "chart": [3, 5, 4, 6, 5, 7, 6, 8],
+        "headerAction": "kebab"
+      }
+    },
+    {
+      "label": "Small + sparkline",
+      "props": {
+        "title": "Runway",
+        "value": "14 mo",
+        "size": "sm",
+        "hasTrend": true,
+        "trendDirection": "down",
+        "trendSentiment": "negative",
+        "trendValue": "2 mo",
+        "chart": [12, 11, 11, 10, 10, 9, 9, 8],
+        "headerAction": "none"
+      }
+    }
+  ]
+}

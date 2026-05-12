@@ -1,0 +1,23 @@
+{
+  "props": ["variant", "size"],
+  "matrix": {
+    "variant": [
+      "primary",
+      "secondary",
+      "tertiary",
+      "special",
+      "monetize",
+      "destructive",
+      "destructive-secondary"
+    ],
+    "size": ["sm", "md", "lg"]
+  },
+  "defaultProps": { "variant": "primary", "size": "md" },
+  "examples": [
+    {
+      "label": "Primary",
+      "props": { "variant": "primary", "size": "md" },
+      "children": "Click me"
+    }
+  ]
+}

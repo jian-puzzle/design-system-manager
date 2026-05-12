@@ -1,0 +1,11 @@
+{
+  "props": ["tone"],
+  "matrix": { "tone": ["info", "positive", "error", "warning"] },
+  "defaultProps": { "tone": "info" },
+  "examples": [
+    { "label": "Info", "props": { "tone": "info", "title": "Saved 3 changes", "description": "Synced to design-system/." } },
+    { "label": "Positive", "props": { "tone": "positive", "title": "Deploy succeeded" } },
+    { "label": "Error", "props": { "tone": "error", "title": "Build failed", "description": "Check the logs for details." } },
+    { "label": "Warning", "props": { "tone": "warning", "title": "Token deprecated" } }
+  ]
+}

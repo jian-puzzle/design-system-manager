@@ -1,0 +1,15 @@
+{
+  "name": "Sizing",
+  "description": "Component heights and icon sizes. Components keep three sizes; icons keep four.",
+  "componentHeight": {
+    "sm": "1.75rem",
+    "md": "2.25rem",
+    "lg": "2.75rem"
+  },
+  "icon": {
+    "sm": "0.75rem",
+    "md": "1rem",
+    "lg": "1.25rem",
+    "xl": "1.5rem"
+  }
+}

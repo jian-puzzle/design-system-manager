@@ -1,0 +1,16 @@
+{
+  "props": ["theme", "style", "leadingIcon", "state"],
+  "matrix": {
+    "theme": ["dark", "light"],
+    "style": ["filled", "outlined"],
+    "leadingIcon": [true, false],
+    "state": ["open", "closed"]
+  },
+  "defaultProps": {
+    "theme": "dark",
+    "style": "outlined",
+    "leadingIcon": true,
+    "state": "open"
+  },
+  "examples": []
+}

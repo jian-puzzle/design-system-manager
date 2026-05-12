@@ -1,0 +1,37 @@
+{
+  "props": ["checked", "disabled", "indeterminate", "state"],
+  "matrix": {
+    "checked": [false, true],
+    "disabled": [false, true]
+  },
+  "defaultProps": {
+    "checked": false,
+    "disabled": false,
+    "indeterminate": false,
+    "label": "Accept terms"
+  },
+  "examples": [
+    { "label": "Unchecked", "props": { "checked": false, "label": "Accept terms" } },
+    { "label": "Checked", "props": { "checked": true, "label": "Subscribe to updates" } },
+    {
+      "label": "Indeterminate",
+      "props": { "checked": false, "indeterminate": true, "label": "Partial selection" }
+    },
+    {
+      "label": "Error",
+      "props": { "checked": false, "label": "Fix this field", "state": "error" }
+    },
+    {
+      "label": "Error checked",
+      "props": { "checked": true, "label": "Invalid when checked", "state": "error" }
+    },
+    {
+      "label": "Disabled",
+      "props": { "checked": false, "disabled": true, "label": "Unavailable" }
+    },
+    {
+      "label": "Disabled checked",
+      "props": { "checked": true, "disabled": true, "label": "Locked option" }
+    }
+  ]
+}

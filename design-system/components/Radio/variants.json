@@ -1,0 +1,25 @@
+{
+  "props": ["checked", "disabled", "state", "tagLabel"],
+  "matrix": {
+    "checked": [false, true],
+    "disabled": [false, true]
+  },
+  "defaultProps": {
+    "checked": false,
+    "label": "Option A",
+    "name": "radio-demo"
+  },
+  "examples": [
+    { "label": "Unselected", "props": { "checked": false, "label": "Option A", "name": "radio-demo" } },
+    { "label": "Selected", "props": { "checked": true, "label": "Option B", "name": "radio-demo" } },
+    { "label": "With tag", "props": { "checked": true, "label": "Pro", "tagLabel": "Beta", "name": "radio-demo" } },
+    {
+      "label": "Error",
+      "props": { "checked": false, "label": "Invalid choice", "state": "error", "name": "radio-demo" }
+    },
+    {
+      "label": "Disabled",
+      "props": { "checked": true, "label": "Locked", "disabled": true, "name": "radio-demo" }
+    }
+  ]
+}

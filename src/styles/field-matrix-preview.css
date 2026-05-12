@@ -1,0 +1,23 @@
+/* Field preview — responsive columns; controls stretch full width in each column */
+
+.field-preview-columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-2xl);
+  align-items: start;
+}
+
+@media (max-width: 52rem) {
+  .field-preview-columns {
+    grid-template-columns: 1fr;
+  }
+}
+
+.field-matrix-preview .field {
+  width: 100%;
+  max-width: 28rem;
+}
+
+.field-matrix-preview .field-preview-variant-actions .field {
+  max-width: none;
+}

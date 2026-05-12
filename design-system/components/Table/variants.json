@@ -1,0 +1,16 @@
+{
+  "props": [],
+  "matrix": {},
+  "examples": [
+    {
+      "label": "Transactions",
+      "props": {
+        "rows": [
+          { "id": 1, "account": "5012", "date": "May 1, 2026", "vendor": { "initials": "FG", "name": "Figma", "color": "#C08FEE" }, "description": "Annual subscription", "category": "Software", "amount": -180 },
+          { "id": 2, "account": "5012", "date": "May 2, 2026", "vendor": { "initials": "AW", "name": "AWS", "color": "#FC7413" }, "description": "Compute & storage", "category": "Infra", "amount": -421.58 },
+          { "id": 3, "account": "4001", "date": "May 3, 2026", "vendor": { "initials": "CL", "name": "Customer LLC", "color": "#50FAAB" }, "description": "Annual contract", "category": "Revenue", "amount": 12000 }
+        ]
+      }
+    }
+  ]
+}
